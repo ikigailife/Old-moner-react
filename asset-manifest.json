@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Old-moner-react/static/css/main.5b073d3d.css",
+    "main.js": "/Old-moner-react/static/js/main.160d3943.js",
+    "index.html": "/Old-moner-react/index.html",
+    "main.5b073d3d.css.map": "/Old-moner-react/static/css/main.5b073d3d.css.map",
+    "main.160d3943.js.map": "/Old-moner-react/static/js/main.160d3943.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5b073d3d.css",
+    "static/js/main.160d3943.js"
+  ]
+}
