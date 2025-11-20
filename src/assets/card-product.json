@@ -1,0 +1,74 @@
+[
+    {
+      "id": 0,
+      "imageUrl": "https://www.figma.com/design/ltXrRGRo44vvZzA7OjSx7c/Store?node-id=4-6&m=dev&t=u9TCTMBKsUvNIeC8-1",
+      "title": "Lugano Classic Watch (Waterproof)",
+      "price": 12999
+    },
+    {
+      "id": 1,
+      "imageUrl": "https://www.figma.com/design/ltXrRGRo44vvZzA7OjSx7c/Store?node-id=4-6&m=dev&t=u9TCTMBKsUvNIeC8-1",
+      "title": "Zanzibar - Linen Pantalon",
+      "price": 8999
+    },
+    {
+      "id": 2,
+      "imageUrl": "https://www.figma.com/design/ltXrRGRo44vvZzA7OjSx7c/Store?node-id=4-6&m=dev&t=u9TCTMBKsUvNIeC8-1",
+      "title": "Gstaad Merino Wool Turtleneck",
+      "price": 8499
+    },
+    {
+      "id": 3,
+      "imageUrl": "https://www.figma.com/design/ltXrRGRo44vvZzA7OjSx7c/Store?node-id=4-6&m=dev&t=u9TCTMBKsUvNIeC8-1",
+      "title": "Cape Town - 100% Linen Shirt",
+      "price": 8799
+    },
+    {
+      "id": 4,
+      "imageUrl": "https://www.figma.com/design/ltXrRGRo44vvZzA7OjSx7c/Store?node-id=4-6&m=dev&t=u9TCTMBKsUvNIeC8-1",
+      "title": "Verbier Half Zip Sweater",
+      "price": 8199
+    },
+    {
+      "id": 5,
+      "imageUrl": "https://www.figma.com/design/ltXrRGRo44vvZzA7OjSx7c/Store?node-id=4-6&m=dev&t=u9TCTMBKsUvNIeC8-1",
+      "title": "The Mandarin Mark",
+      "price": 7299
+    },
+    {
+      "id": 6,
+      "imageUrl": "https://www.figma.com/design/ltXrRGRo44vvZzA7OjSx7c/Store?node-id=4-6&m=dev&t=u9TCTMBKsUvNIeC8-1",
+      "title": "Paris High Waist Pantalon",
+      "price": 7799
+    },
+    {
+      "id": 7,
+      "imageUrl": "https://www.figma.com/design/ltXrRGRo44vvZzA7OjSx7c/Store?node-id=4-6&m=dev&t=u9TCTMBKsUvNIeC8-1",
+      "title": "Old Money Suede Penny Loafers",
+      "price": 9499
+    },
+    {
+      "id": 8,
+      "imageUrl": "https://www.figma.com/design/ltXrRGRo44vvZzA7OjSx7c/Store?node-id=4-6&m=dev&t=u9TCTMBKsUvNIeC8-1",
+      "title": "Old Money Suede Loafers",
+      "price": 8999
+    },
+    {
+      "id": 9,
+      "imageUrl": "https://www.figma.com/design/ltXrRGRo44vvZzA7OjSx7c/Store?node-id=4-6&m=dev&t=u9TCTMBKsUvNIeC8-1",
+      "title": "Old Money Suede Clogs",
+      "price": 8499
+    },
+    {
+      "id": 10,
+      "imageUrl": "https://www.figma.com/design/ltXrRGRo44vvZzA7OjSx7c/Store?node-id=4-6&m=dev&t=u9TCTMBKsUvNIeC8-1",
+      "title": "The Monte Carlo Knit Polo",
+      "price": 8999
+    },
+    {
+      "id": 11,
+      "imageUrl": "https://www.figma.com/design/ltXrRGRo44vvZzA7OjSx7c/Store?node-id=4-6&m=dev&t=u9TCTMBKsUvNIeC8-1",
+      "title": "ST Tropez Ribbed Shirt",
+      "price": 11299
+    }
+]
